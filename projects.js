@@ -72,7 +72,7 @@ const PROJECTS = [
     roleShort: "Narrative Design, Level Design, Asset Direction", duration: "One Semester",
     tags: ["3D", "Unity"], cats: ["Games", "3D", "Unity"], lobes: 6,
     summary: "Capstone and multidisciplinary research project between the Pitt School of Nursing and Pitt School of Computer Science to help cancer patients develop better self advocacy skills. Utilizes AI chatbot API to simulate conversation between the player and NPCs.",
-    overview: "StrongTogether3D is a work-in-progress game built in collaboration with staff from Pitt's School of Nursing. The player moves through a hospital (a lobby, hallways, a doctor's office, a patient room, a pharmacy, and a social worker's office) and practices navigating situations cancer patients commonly face during treatment. This is simulated through the use of an AI Chatbot API.",
+    overview: "Strong Together (or StrongTogether3D) is a work-in-progress game built in collaboration with staff from Pitt's School of Nursing. The player moves through a hospital (a lobby, hallways, a doctor's office, a patient room, a pharmacy, and a social worker's office) and practices navigating situations cancer patients commonly face during treatment. This is simulated through the use of an AI Chatbot API.",
     role: "I worked on narrative, environment, level design and asset direction in Unity.",
     highlights: [
       "Built the hospital rooms",
