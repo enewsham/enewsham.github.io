@@ -66,7 +66,7 @@ const PROJECTS = [
 
      // ----- SCI CAPSTONE ----------------------------------------------------------------------------------------------------------------------------------
 
-  { id: "strongtogether3d", title: "StrongTogether3D", year: "2026", kind: "Team project", context: "SCI Capstone",
+  { id: "strongtogether3d", title: "Strong Together", year: "2026", kind: "Team project", context: "SCI Capstone",
     cover: "strong-together-3D-project/3d/hospitalRoomCreation.png",
     coverText: "Strong\nTogether3D", coverBg: "#2A3A52", coverInk: "#E3F1EE",
     roleShort: "Narrative Design, Level Design, Asset Direction", duration: "One Semester",
