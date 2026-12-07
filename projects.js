@@ -60,7 +60,7 @@ const PROJECTS = [
     // ----- SPRUCE ----------------------------------------------------------------------------------------------------------------------------------
 
   { id: "spruce", title: "Spruce", year: "2026", kind: "Team project", context: "Pitt Design Jam 2026",
-    cover: "/home/eli/Documents/GitHub/portfolio test copy/spruce/applogo1.png", coverFit: "contain", coverBg: "#243F2E",
+    cover: "spruce/applogo1.png", coverFit: "contain", coverBg: "#243F2E",
     roleShort: "Designer", duration: "One Week",
     tags: ["Physical design", "UX"], cats: ["Physical", "UX"], lobes: 5,
     summary: "Winner for Best All Around Project at the Pitt 2026 Design Jam. Connectable playground modules that add park amenities, plus an app that helps local families meet.",
