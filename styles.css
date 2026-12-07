@@ -244,6 +244,13 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .pj-gallery button:focus-visible { outline: 2px solid var(--accent); outline-offset: 0.1875rem; }
 .pj-video { aspect-ratio: 16 / 9; border-radius: 1.25rem; overflow: hidden; background: var(--md-sys-color-surface-container); margin-top: 0.5rem; }
 .pj-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+.pj-video-item + .pj-video-item { margin-top: 2rem; }
+.pj-video-item figcaption { margin-top: 0.625rem; font-size: max(0.875rem, 14px); color: var(--md-sys-color-on-surface-variant); }
+/* Video files keep their own shape (phone clips are often portrait) */
+.pj-video.file { aspect-ratio: auto; background: none; border-radius: 0; }
+.pj-video.file video { display: block; max-width: 100%; max-height: 75vh; width: auto; height: auto; border-radius: 1.25rem; background: #000; }
+/* Small pixel art: scale up crisply instead of blurring. Set  pixel: true  on a gallery image. */
+.strip button.pixel img, .lightbox img.pixel { image-rendering: pixelated; }
 .pj-video.empty-slot { display: grid; place-content: center; justify-items: center; gap: 0.5rem; padding: 1.5rem; text-align: center; color: var(--md-sys-color-on-surface-variant); font-size: max(0.9375rem, 15px); }
 .pj-video.empty-slot .msr { font-size: 2rem; }
 

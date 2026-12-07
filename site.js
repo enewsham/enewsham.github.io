@@ -3,7 +3,18 @@ const ROOT = window.ROOT || "";
 const projectUrl = p => ROOT + (p.page || `project.html?id=${p.id}`);
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const byId = id => PROJECTS.find(p => p.id === id);
-const li = a => a.map(x => `<li>${x}</li>`).join("");
+/* Accepts a list ["a", "b"] or a single string "a" (a string becomes one item) */
+const li = a => [].concat(a || []).map(x => `<li>${x}</li>`).join("");
+/* Turns normal YouTube/Vimeo links into embed links, so either kind works in projects.js.
+   videoInfo(url) -> { embed, watch, site } */
+const videoInfo = u => {
+  const yt = u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
+  if (yt) return { embed: `https://www.youtube-nocookie.com/embed/${yt[1]}?rel=0`, watch: `https://www.youtube.com/watch?v=${yt[1]}`, site: "YouTube" };
+  const vm = u.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+  if (vm) return { embed: `https://player.vimeo.com/video/${vm[1]}`, watch: `https://vimeo.com/${vm[1]}`, site: "Vimeo" };
+  return { embed: u, watch: u, site: "" };
+};
+const embedUrl = u => videoInfo(u).embed;
 const vt = fn => (document.startViewTransition && !reduced) ? document.startViewTransition(fn) : (fn(), null);
 const params = new URLSearchParams(location.search);
 
