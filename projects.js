@@ -71,7 +71,7 @@ const PROJECTS = [
     cover: "strong-together-3D-project/3d/hospitalRoomCreation.png",
     coverText: "Strong\nTogether3D", coverBg: "#2A3A52", coverInk: "#E3F1EE",
     roleShort: "Narrative Design, Level Design, Asset Direction", duration: "One Semester",
-    tags: ["3D", "Unity"], cats: ["Games", "3D", "Unity"], lobes: 6,
+    tags: ["3D", "Unity"], cats: ["Games", "3D", "Unity", "Narrative"], lobes: 6,
     summary: "SCI Capstone and multidisciplinary research project between the Pitt School of Nursing and School of Computer Science to help cancer patients develop better self advocacy skills. Utilizes AI chatbot API to simulate conversation between the player and NPCs.",
     overview: [
       "Strong Together (or StrongTogether3D) is a work-in-progress game built in collaboration with staff from Pitt's School of Nursing. The player moves through a hospital (a lobby, hallways, a doctor's office, a patient room, a pharmacy, and a social worker's office) and practices navigating situations cancer patients commonly face during treatment. This is simulated through the use of an AI Chatbot API."
@@ -288,4 +288,4 @@ const PROJECTS = [
 */
 ];
 
-const FILTERS = ["All", "Unity", "VR", "Narrative", "Physical", "UX"];
+const FILTERS = ["All", "2D", "3D", "VR", "Narrative", "Physical", "UX"];
