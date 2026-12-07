@@ -231,8 +231,10 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 .pj-section .text { font-size: max(clamp(1.125rem, 1.7vw, 1.3125rem), 16px); line-height: 1.6; letter-spacing: -.01em; max-width: 62ch; }
 .pj-section .text + .text { margin-top: 1rem; }
 .pj-list { list-style: none; padding: 0; margin-top: 1.75rem; max-width: 62ch; counter-reset: h; }
-.pj-list li { display: grid; grid-template-columns: 2.25rem 1fr; padding: 1rem 0; border-top: 1px solid var(--md-sys-color-outline-variant); font-size: max(1.125rem, 16px); }
-.pj-list li:last-child { border-bottom: 1px solid var(--md-sys-color-outline-variant); }
+.pj-list li { display: grid; grid-template-columns: 2.25rem 1fr; font-size: max(1.125rem, 16px); }
+.pj-list { display: grid; gap: 0.75rem; }
+
+
 .pj-list li::before { content: ""; width: 0.5rem; height: 0.5rem; margin-top: .55em; border-radius: 50%; background: var(--md-sys-color-on-surface); }
 
 .pj-gallery { display: grid; gap: 1rem; grid-template-columns: 1fr; margin-top: 2rem; }
