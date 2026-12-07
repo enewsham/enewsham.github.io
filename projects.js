@@ -206,10 +206,10 @@ const PROJECTS = [
     links: [
       { href: "https://sonicdrives.itch.io/nine-to-five", label: "Play on itch.io" },
       { href: "https://github.com/Anish-Satish/Amazon-Simulator", label: "GitHub repo" }
-    ] },
+    ] }
 
      // ----- MACHINA : GENESIS ----------------------------------------------------------------------------------------------------------------------------------
-
+/*
     { id: "genesis", title: "MACHINA : GENESIS", year: "Ongoing", kind: "Personal project", context: "Solo development",
     coverText: "MACHINA :\nGENESIS", coverBg: "#2A3A52", coverInk: "#E3F1EE",
     roleShort: "Solo Developer", duration: "Ongoing",
@@ -223,7 +223,7 @@ const PROJECTS = [
     video: "",
     reflection: "Placeholder",
     tools: ["GitHub", "Blueprint Visual Scripting", "Unreal Engine"], links: [] }
-
+*/
 ];
 
 const FILTERS = ["All", "Unity", "VR", "Narrative", "Physical", "UX"];
