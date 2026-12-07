@@ -89,15 +89,18 @@ if (!p) {
     return `<figure class="pj-video-item">${player}<figcaption>${v.caption ? `${v.caption} · ` : ""}<a class="link" href="${info.watch}" target="_blank" rel="noopener">Watch on ${info.site || "the original site"}</a></figcaption></figure>`;
   }).join("");
 
+  /* Text fields can be one string or a list of strings (one per paragraph) */
+  const paras = v => [].concat(v).filter(Boolean).map(t => `<p class="text">${t}</p>`).join("");
+
   /* Each section appears only if it has content */
   const sections = [
-    ["overview", "Overview", p.overview && `<p class="text">${p.overview}</p>`],
-    ["challenge", "The challenge", p.challenge && `<p class="text">${p.challenge}</p>`],
-    ["role", "My role", (p.role || [].concat(p.highlights || []).length) && `${p.role ? `<p class="text">${p.role}</p>` : ""}${[].concat(p.highlights || []).length ? `<ul class="pj-list">${li(p.highlights)}</ul>` : ""}`],
+    ["overview", "Overview", p.overview && paras(p.overview)],
+    ["challenge", "The challenge", p.challenge && paras(p.challenge)],
+    ["role", "My role", (p.role || [].concat(p.highlights || []).length) && `${p.role ? paras(p.role) : ""}${[].concat(p.highlights || []).length ? `<ul class="pj-list">${li(p.highlights)}</ul>` : ""}`],
     ["my-work", "My work", myWork],
-    ["process", "Process", `${p.process ? `<p class="text">${p.process}</p>` : ""}${gallery}`],
+    ["process", "Process", `${p.process ? paras(p.process) : ""}${gallery}`],
     ["video", vids.length > 1 ? "Videos" : "Video", videoHtml],
-    ["outcome", "Outcome", p.outcome && `<p class="text">${p.outcome}</p>`],
+    ["outcome", "Outcome", p.outcome && paras(p.outcome)],
     ["reflection", "Reflection", p.reflection && `<p class="pj-quote">${p.reflection}</p>`],
     ["links", "Links", p.links?.length && `<div class="pj-links">${p.links.map((l, k) =>
       `<a class="btn ${k ? "line" : "solid"}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label}<span class="msr" aria-hidden="true">arrow_outward</span></a>`).join("")}</div>`]
