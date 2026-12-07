@@ -134,24 +134,7 @@ const PROJECTS = [
     reflection: "This project was one of my first times working with and designing technical hardware, especially with using it to tell an interactive narrative.",
     tools: ["Arduino", "Arduino IDE", "Hardware assembly skills"],
     links: [{ href: "arduino-anomaly-device/Device%20Presentation.pdf", label: "Presentation slides (PDF)" }] },
-
-    /*
-
-  { id: "genesis", title: "MACHINA : GENESIS", year: "Ongoing", kind: "Personal project", context: "Solo development",
-    coverText: "MACHINA :\nGENESIS", coverBg: "#2A3A52", coverInk: "#E3F1EE",
-    roleShort: "Solo developer", duration: "Ongoing",
-    tags: ["Unity"], cats: ["Games", "Narrative", "Unity"], lobes: 12,
-    summary: "Game inspired by the original Deus Ex, set in a Fallout-style wasteland.",
-    overview: "Heavily inspired by the original Deus Ex, with a wasteland world inspired by Fallout. Carries themes of self-discovery, finding your place in the world, the ethics of artificial intelligence, the social problems of the digital age, recovery, and making peace with the past.",
-    role: "Solo developer, covering design, programming, and systems.",
-    highlights: "Placeholder",
-    process: "Placeholder",
-    gallery: [],
-    video: "",
-    reflection: "Placeholder",
-    tools: ["Unity", "C#", "Git"], links: [] },
-    */
-
+  
      // ----- SCI CAPSTONE ----------------------------------------------------------------------------------------------------------------------------------
 
   { id: "strongtogether3d", title: "StrongTogether3D", year: "2026", kind: "Team project", context: "SCI Capstone",
@@ -203,8 +186,10 @@ const PROJECTS = [
     overview: "A 3D simulator style game about warehouse work. The player packs customers' items into boxes and hauls them out to the delivery truck using a dolly, racing to deliver at least 30 boxes before a three-minute timer runs out. The jam's theme was \"dolly\", in reference to Dolly Parton. We used the theme through the use of a dolly to carry boxes, as well as the connection to the game's title, Nine to Five.",
     role: "Concept design and level design. My team came up with the concept, and I designed the Unity level.",
     highlights: [
-      "Laid out the route from the shelves to the packing table to the truck",
+      "Designed the entire level the game takes place in",
       "Applied low poly shader to the game",
+      "Designed the UI for the game",
+      "Designed the main menu"
 
     ],
     process: "Placeholder",
@@ -221,7 +206,23 @@ const PROJECTS = [
     links: [
       { href: "https://sonicdrives.itch.io/nine-to-five", label: "Play on itch.io" },
       { href: "https://github.com/Anish-Satish/Amazon-Simulator", label: "GitHub repo" }
-    ] }
+    ] },
+
+     // ----- MACHINA : GENESIS ----------------------------------------------------------------------------------------------------------------------------------
+
+    { id: "genesis", title: "MACHINA : GENESIS", year: "Ongoing", kind: "Personal project", context: "Solo development",
+    coverText: "MACHINA :\nGENESIS", coverBg: "#2A3A52", coverInk: "#E3F1EE",
+    roleShort: "Solo Developer", duration: "Ongoing",
+    tags: ["Narrative", "3D"], cats: ["Games", "Narrative"], lobes: 12,
+    summary: "Game inspired by the original <i>Deus Ex</i>, set in a <i>Fallout</i>-style wasteland.",
+    overview: "Heavily inspired by the original Deus Ex, with a wasteland world inspired by Fallout. Carries themes of self-discovery, finding your place in the world, the ethics of artificial intelligence, the social problems of the digital age, recovery, and making peace with the past.",
+    role: "Solo developer, covering design, programming, and systems.",
+    highlights: "Placeholder",
+    process: "Placeholder",
+    gallery: [],
+    video: "",
+    reflection: "Placeholder",
+    tools: ["GitHub", "Blueprint Visual Scripting", "Unreal Engine"], links: [] }
 
 ];
 
