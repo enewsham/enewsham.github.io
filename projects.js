@@ -63,6 +63,7 @@ const PROJECTS = [
       { href: "https://sidequestvr.com/app/55470", label: "Play on SideQuest" },
       { href: "https://github.com/CaleMoore28/TheHeart", label: "GitHub repo" }
     ] },
+    
 
      // ----- SCI CAPSTONE ----------------------------------------------------------------------------------------------------------------------------------
 
