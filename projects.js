@@ -216,7 +216,7 @@ const PROJECTS = [
     tags: ["Narrative", "3D"], cats: ["Games", "Narrative"], lobes: 12,
     summary: "Game inspired by the original <i>Deus Ex</i>, set in a <i>Fallout</i>-style wasteland.",
     overview: "Heavily inspired by the original Deus Ex, with a wasteland world inspired by Fallout. Carries themes of self-discovery, finding your place in the world, the ethics of artificial intelligence, the social problems of the digital age, recovery, and making peace with the past.",
-    role: "Solo developer, covering design, programming, and systems.",
+    role: "Solo developer",
     highlights: "Placeholder",
     process: "Placeholder",
     gallery: [],
