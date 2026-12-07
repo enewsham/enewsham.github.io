@@ -91,14 +91,43 @@ const PROJECTS = [
 
      // ----- ANEMOIA ----------------------------------------------------------------------------------------------------------------------------------
 
-  { id: "anemoia", title: "Anemoia", year: "2026", kind: "Team project", context: "English Capstone",
-    page: "anemoia-design/index.html",   // Anemoia has its own pg
+    { id: "anemoia", title: "Anemoia", year: "2026", kind: "Team project", context: "English Capstone",
     cover: "img/anemoia/cover/anemoia-cover.png", coverPos: "left center",
     roleShort: "Project Manager, Narrative Designer, Lead Artist", duration: "One Semester",
     tags: ["VR", "Narrative design", "Unity"], cats: ["VR", "Narrative", "Games"], lobes: 9,
     summary: "A VR narrative for Meta Quest 2 about a transgender student coming back home from college and stepping into the objects of a childhood they never felt present in.",
+    overview: "Anemoia is a virtual reality game for the Meta Quest 2, built in Unity, about a queer student returning home from college for break. The player examines objects in their childhood bedroom and steps into them, triggering flashback minigames that gradually reveal the protagonist's experiences with queerness and family. The title comes from The Dictionary of Obscure Sorrows, where anemoia means nostalgia for a time you never experienced.",
+    challenge: "Can VR create emotions, empathy, and an understanding of queer stories where other mediums struggle? The game explores gender, memory, family trauma, and survival through a childhood the protagonist lived but never felt present in.",
+    role: "As project manager, I led the team through the capstone, pacing our work, keeping communication going, and guiding decisions we made as a group. I also designed the narrative and created the character, environment, and object concept art and the storyboards for the opening sequence.",
+    highlights: [
+      "Led the pivot from our original horror concept, The Heart, to Anemoia",
+      "Reworked the game from a walking simulator into interactive minigames based on classmate playtesting",
+      "Designed the King Arthur sword-in-the-stone scene and the photograph scene",
+      "Created the character, environment, and object concept art and storyboarded the opening sequence",
+      "Released a playable build on SideQuest"
+    ],
+    process: "We started with research into VR immersion, spatial audio, walking simulators, the relationship between players and their avatars, and transgender representation in games. From rough sketches and concept art, we built the basics in Unity. Playtesting in class workshops showed that players responded most to physical interaction, especially a scene where they swing a sword, so we turned each object in the bedroom into its own minigame.",
+    myWork: [
+      { src: "anemoia-design/images/mm.png", caption: "Finished concept art" },
+      { src: "anemoia-design/images/refMC-outfit1.png", caption: "Main character outfit reference" },
+      { src: "anemoia-design/images/3.jpg", caption: "Early concept art for the main character's bedroom" },
+      { src: "anemoia-design/images/BookObjectPng.png", caption: "The medieval town where the King Arthur story takes place" },
+      { src: "anemoia-design/images/objectsSketches-book.png", caption: "Concept art for the book object" },
+      { src: "anemoia-design/images/objectsSketches-photograph.png", caption: "Concept art for the photograph object" },
+      { src: "anemoia-design/images/START.jpg", caption: "Early main menu design" }
+    ],
+    gallery: [
+      { src: "anemoia-design/images/early1.png", caption: "Early Unity build" },
+      { src: "anemoia-design/images/early2.png", caption: "Early Unity build" },
+      { src: "anemoia-design/images/bdsc.png", caption: "Unity development screenshot" },
+      { src: "anemoia-design/images/Screenshot%202026-04-27%20173716.png", caption: "Unity development screenshot, April 27" }
+    ],
+    video: "",
+    outcome: "The final capstone build moves between scenes, starting in the bedroom. Each object opens a playable scene where the player explores and completes a task. It's a finished foundation for continued development.",
+    reflection: "This was my first time as a project manager. It taught me what structure helps me work better as both a designer and a leader: how to pace work, communicate, and make decisions for and as a group.",
     tools: ["Unity", "C#", "Visual Studio Code", "Meta Quest 2", "SideQuest"],
     links: [
+      { href: "anemoia-design/index.html", label: "Read the full design narrative" },
       { href: "https://sidequestvr.com/app/55470", label: "Play on SideQuest" },
       { href: "https://github.com/CaleMoore28/TheHeart", label: "GitHub repo" }
     ] },
@@ -206,11 +235,11 @@ const PROJECTS = [
     links: [
       { href: "https://sonicdrives.itch.io/nine-to-five", label: "Play on itch.io" },
       { href: "https://github.com/Anish-Satish/Amazon-Simulator", label: "GitHub repo" }
-    ] }
+    ] },
 
      // ----- MACHINA : GENESIS ----------------------------------------------------------------------------------------------------------------------------------
-/*
-    { id: "genesis", title: "MACHINA : GENESIS", year: "Ongoing", kind: "Personal project", context: "Solo development",
+
+    { id: "genesis", title: "MACHINA : GENESIS", year: "2026", kind: "Personal project", context: "Solo development",
     coverText: "MACHINA :\nGENESIS", coverBg: "#2A3A52", coverInk: "#E3F1EE",
     roleShort: "Solo Developer", duration: "Ongoing",
     tags: ["Narrative", "3D"], cats: ["Games", "Narrative"], lobes: 12,
@@ -223,7 +252,6 @@ const PROJECTS = [
     video: "",
     reflection: "Placeholder",
     tools: ["GitHub", "Blueprint Visual Scripting", "Unreal Engine"], links: [] }
-*/
 ];
 
 const FILTERS = ["All", "Unity", "VR", "Narrative", "Physical", "UX"];
