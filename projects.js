@@ -69,7 +69,7 @@ const PROJECTS = [
     highlights: "",
     process: "The modules are built around a central tower that other pieces connect to. Alongside them, we sketched the app's playground page: the playground's name, location, and hours at the top, then sections for the tower's features and the playground's features. The brand uses a deep forest green with a mint and soft-white neutral tones. <br><br> One teammate used Blender to design 3D model prototypes for the modules that can connect together. After being modeled, these were 3D printed, and presented to the judges to see as part of our final presentation.",
     myWork: [
-      { src: "spruce/img1.png",                                 caption: "Spruce profile picture icon", bg: "#F0FBF5" },
+      { src: "spruce/img1",                                 caption: "Spruce profile picture icon", bg: "#F0FBF5" },
       { src: "spruce/78828d13-bc7b-47a9-a659-b19b59d3932b.png", caption: "Alternate logo colorway", bg: "#F0FBF5" },
       { src: "spruce/15f71719-6355-400e-bf7b-f163aa8ad9e7.png", caption: "concept art for tower modules", bg: "#F0FBF5" },
       { src: "spruce/b8eb98a7-0140-4a8c-a867-f17ea76340b9.png", caption: "Spruce color palette", bg: "#FFFFFF" },
