@@ -1,119 +1,177 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#141414">
-<!-- Paint the page dark immediately, before the stylesheets load (stops the white flash) -->
-<style>html { background: #141414; color-scheme: dark; }</style>
-<title>Project | Eli Newsham</title>
-<meta name="description" content="Project case study by Eli Newsham.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300,0,0&display=block">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="index.html">Eli Newsham</a>
-    <nav aria-label="Primary"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
-    <a class="btn solid small" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-  </div>
-</header>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#141414" />
+        <!-- Paint the page dark immediately, before the stylesheets load (stops the white flash) -->
+        <style>
+            html {
+                background: #141414;
+                color-scheme: dark;
+            }
+        </style>
+        <title>Project | Eli Newsham</title>
+        <meta name="description" content="Project case study by Eli Newsham." />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300,0,0&display=block"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <header class="top">
+            <div class="wrap">
+                <a class="brand" href="index.html">Eli Newsham</a>
+                <nav aria-label="Primary">
+                    <a href="index.html#work">Work</a><a href="index.html#about">About</a
+                    ><a href="index.html#contact">Contact</a>
+                </nav>
+                <!-- resume link opens in new tab -->
+                <a class="btn solid small" href="resume/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            </div>
+        </header>
 
-<main id="project" class="wrap pj"></main>
+        <main id="project" class="wrap pj"></main>
 
-<footer><div class="wrap"><span>Eli Newsham, 2026</span><span>Created with GitHub Pages</span></div></footer>
+        <footer>
+            <div class="wrap"><span>Eli Newsham, 2026</span><span>Created with GitHub Pages</span></div>
+        </footer>
 
-<dialog class="lightbox" aria-label="Image viewer">
-  <img alt="">
-  <div class="lb-bar">
-    <p></p>
-    <button class="icon-btn" type="button" data-step="-1" aria-label="Previous image"><span class="msr" aria-hidden="true">arrow_back</span></button>
-    <button class="icon-btn" type="button" data-step="1" aria-label="Next image"><span class="msr" aria-hidden="true">arrow_forward</span></button>
-    <button class="icon-btn" type="button" data-close aria-label="Close"><span class="msr" aria-hidden="true">close</span></button>
-  </div>
-</dialog>
+        <dialog class="lightbox" aria-label="Image viewer">
+            <img alt="" />
+            <div class="lb-bar">
+                <p></p>
+                <button class="icon-btn" type="button" data-step="-1" aria-label="Previous image">
+                    <span class="msr" aria-hidden="true">arrow_back</span>
+                </button>
+                <button class="icon-btn" type="button" data-step="1" aria-label="Next image">
+                    <span class="msr" aria-hidden="true">arrow_forward</span>
+                </button>
+                <button class="icon-btn" type="button" data-close aria-label="Close">
+                    <span class="msr" aria-hidden="true">close</span>
+                </button>
+            </div>
+        </dialog>
 
-<script src="projects.js"></script>
-<script src="site.js"></script>
-<script>
-const mount = document.getElementById("project");
-const p = byId(params.get("id"));
-if (p && p.page) location.replace(projectUrl(p) + location.search.replace(/[?&]id=[^&]*/, "").replace(/^&/, "?"));
+        <script src="projects.js"></script>
+        <script src="site.js"></script>
+        <script>
+            const mount = document.getElementById("project");
+            const p = byId(params.get("id"));
+            if (p && p.page)
+                location.replace(projectUrl(p) + location.search.replace(/[?&]id=[^&]*/, "").replace(/^&/, "?"));
 
-if (!p) {
-  mount.innerHTML = `
+            if (!p) {
+                mount.innerHTML = `
     <div class="not-found">
       <h1>Project not found</h1>
       <p>This link doesn't match any project. It may have been renamed.</p>
       <a class="btn solid" href="index.html#work">See all work</a>
     </div>`;
-  document.title = "Project not found | Eli Newsham";
-} else {
-  const i = PROJECTS.indexOf(p), n = PROJECTS.length;
-  const prev = PROJECTS[(i - 1 + n) % n], next = PROJECTS[(i + 1) % n];
-  /* Two galleries: "gallery" is the whole project (teammates' work included),
-     "myWork" is only what Eli made. Each opens in the lightbox and steps through its own images. */
-  const norm = list => (list || []).map(g => typeof g === "string" ? { src: g, caption: "" } : g);
-  const sets = { process: norm(p.gallery), mine: norm(p.myWork) };
-  const strip = (key, name) => `<div class="strip-wrap" data-gallery="${name}"><div class="strip">${sets[key].map((g, k) =>
-      `<button type="button" data-set="${key}" data-shot="${k}" aria-label="Enlarge: ${g.caption || `${name} image ${k + 1}`}"${g.pixel ? ` class="pixel"` : ""}${g.bg ? ` style="background:${g.bg}"` : ""}><img loading="lazy" src="${ROOT}${g.src}" alt="${g.caption || ""}"></button>`).join("")}</div></div>`;
+                document.title = "Project not found | Eli Newsham";
+            } else {
+                const i = PROJECTS.indexOf(p),
+                    n = PROJECTS.length;
+                const prev = PROJECTS[(i - 1 + n) % n],
+                    next = PROJECTS[(i + 1) % n];
+                /* "gallery" is the whole project
+                "myWork" is only what i made */
+                const norm = (list) => (list || []).map((g) => (typeof g === "string" ? { src: g, caption: "" } : g));
+                const sets = { process: norm(p.gallery), mine: norm(p.myWork) };
+                const strip = (key, name) =>
+                    `<div class="strip-wrap" data-gallery="${name}"><div class="strip">${sets[key]
+                        .map(
+                            (g, k) =>
+                                `<button type="button" data-set="${key}" data-shot="${k}" aria-label="Enlarge: ${g.caption || `${name} image ${k + 1}`}"${g.pixel ? ` class="pixel"` : ""}${g.bg ? ` style="background:${g.bg}"` : ""}><img loading="lazy" src="${ROOT}${g.src}" alt="${g.caption || ""}"></button>`
+                        )
+                        .join("")}</div></div>`;
 
-  /* Empty process galleries keep the placeholder grid. An empty myWork hides its section. */
-  const gallery = sets.process.length
-    ? strip("process", p.title)
-    : `<div class="pj-gallery">${[0, 1, 2].map(() => `<figure>${cover(p, "", null, "Add a process image")}</figure>`).join("")}</div>`;
-  const myWork = sets.mine.length && strip("mine", `${p.title}: my work`);
+                /* empty galleries keep the placeholder grid; empty myWork = hides */
+                const gallery = sets.process.length
+                    ? strip("process", p.title)
+                    : `<div class="pj-gallery">${[0, 1, 2].map(() => `<figure>${cover(p, "", null, "Add a process image")}</figure>`).join("")}</div>`;
+                const myWork = sets.mine.length && strip("mine", `${p.title}: my work`);
 
-  /* Videos: one link, or a list of { src, caption }. Files in the repo (.mp4/.webm) play in a native player. */
-  const vids = [].concat(p.video || []).map(v => typeof v === "string" ? { src: v } : v).filter(v => v.src);
-  const isFile = src => !/^https?:/i.test(src) && /\.(mp4|webm|m4v|mov)$/i.test(src);
-  /* YouTube blocks embeds that don't receive the page's address, so the iframe always sends it
-     (referrerpolicy). Pages opened straight from a folder (file://) can't send one at all. */
-  const local = location.protocol === "file:";
-  const videoHtml = vids.map(v => {
-    const label = v.caption || `${p.title} video`;
-    if (isFile(v.src)) return `<figure class="pj-video-item">
+                /* videos: one link or list of links { src, caption } */
+                const vids = []
+                    .concat(p.video || [])
+                    .map((v) => (typeof v === "string" ? { src: v } : v))
+                    .filter((v) => v.src);
+                const isFile = (src) => !/^https?:/i.test(src) && /\.(mp4|webm|m4v|mov)$/i.test(src);
+                /* yt iframe */
+                const local = location.protocol === "file:";
+                const videoHtml = vids
+                    .map((v) => {
+                        const label = v.caption || `${p.title} video`;
+                        if (isFile(v.src))
+                            return `<figure class="pj-video-item">
       <div class="pj-video file"><video controls playsinline preload="metadata"${v.poster ? ` poster="${ROOT}${v.poster}"` : ""}>
         <source src="${ROOT}${v.src}" type="video/${/\.webm$/i.test(v.src) ? "webm" : "mp4"}">
         <a href="${ROOT}${v.src}">Download the video</a>
       </video></div>${v.caption ? `<figcaption>${v.caption}</figcaption>` : ""}</figure>`;
-    const info = videoInfo(v.src);
-    const player = local
-      ? `<div class="pj-video empty-slot"><span class="msr" aria-hidden="true">play_circle</span>${info.site || "Embedded"} videos can't play when this page is opened from a folder. They work on the live site.</div>`
-      : `<div class="pj-video"><iframe src="${info.embed}" title="${label}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>`;
-    return `<figure class="pj-video-item">${player}<figcaption>${v.caption ? `${v.caption} · ` : ""}<a class="link" href="${info.watch}" target="_blank" rel="noopener">Watch on ${info.site || "the original site"}</a></figcaption></figure>`;
-  }).join("");
+                        const info = videoInfo(v.src);
+                        const player = local
+                            ? `<div class="pj-video empty-slot"><span class="msr" aria-hidden="true">play_circle</span>${info.site || "Embedded"} videos can't play when this page is opened from a folder. They work on the live site.</div>`
+                            : `<div class="pj-video"><iframe src="${info.embed}" title="${label}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowfullscreen></iframe></div>`;
+                        return `<figure class="pj-video-item">${player}<figcaption>${v.caption ? `${v.caption} · ` : ""}<a class="link" href="${info.watch}" target="_blank" rel="noopener">Watch on ${info.site || "the original site"}</a></figcaption></figure>`;
+                    })
+                    .join("");
 
-  /* Text fields can be one string or a list of strings (one per paragraph) */
-  const paras = v => [].concat(v).filter(Boolean).map(t => `<p class="text">${t}</p>`).join("");
+                const paras = (v) =>
+                    []
+                        .concat(v)
+                        .filter(Boolean)
+                        .map((t) => `<p class="text">${t}</p>`)
+                        .join("");
 
-  /* Each section appears only if it has content */
-  const sections = [
-    ["overview", "Overview", p.overview && paras(p.overview)],
-    ["challenge", "The challenge", p.challenge && paras(p.challenge)],
-    ["role", "My role", (p.role || [].concat(p.highlights || []).length) && `${p.role ? paras(p.role) : ""}${[].concat(p.highlights || []).length ? `<ul class="pj-list">${li(p.highlights)}</ul>` : ""}`],
-    ["my-work", "My work", myWork],
-    ["process", "Process", `${p.process ? paras(p.process) : ""}${gallery}`],
-    ["video", vids.length > 1 ? "Videos" : "Video", videoHtml],
-    ["outcome", "Outcome", p.outcome && paras(p.outcome)],
-    ["reflection", "Reflection", p.reflection && `<p class="pj-quote">${p.reflection}</p>`],
-    ["links", "Links", p.links?.length && `<div class="pj-links">${p.links.map((l, k) =>
-      `<a class="btn ${k ? "line" : "solid"}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label}<span class="msr" aria-hidden="true">arrow_outward</span></a>`).join("")}</div>`]
-  ].filter(s => s[2]);
+                const sections = [
+                    ["overview", "Overview", p.overview && paras(p.overview)],
+                    ["challenge", "The challenge", p.challenge && paras(p.challenge)],
+                    [
+                        "role",
+                        "My role",
+                        (p.role || [].concat(p.highlights || []).length) &&
+                            `${p.role ? paras(p.role) : ""}${[].concat(p.highlights || []).length ? `<ul class="pj-list">${li(p.highlights)}</ul>` : ""}`,
+                    ],
+                    ["my-work", "My work", myWork],
+                    ["process", "Process", `${p.process ? paras(p.process) : ""}${gallery}`],
+                    ["video", vids.length > 1 ? "Videos" : "Video", videoHtml],
+                    ["outcome", "Outcome", p.outcome && paras(p.outcome)],
+                    ["reflection", "Reflection", p.reflection && `<p class="pj-quote">${p.reflection}</p>`],
+                    [
+                        "links",
+                        "Links",
+                        p.links?.length &&
+                            `<div class="pj-links">${p.links
+                                .map(
+                                    (l, k) =>
+                                        `<a class="btn ${k ? "line" : "solid"}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label}<span class="msr" aria-hidden="true">arrow_outward</span></a>`
+                                )
+                                .join("")}</div>`,
+                    ],
+                ].filter((s) => s[2]);
 
-  mount.innerHTML = `
+                mount.innerHTML = `
     <a class="back" href="index.html#work"><span class="msr" aria-hidden="true">arrow_back</span>All work</a>
     <header class="pj-head">
       <h1>${p.title}</h1>
       <p class="summary">${p.summary}</p>
       <ul class="tags">${li(p.tags)}</ul>
-      ${p.links?.length ? `<div class="pj-links" style="margin-top:2rem">${p.links.map((l, k) =>
-        `<a class="btn ${k ? "line" : "solid"}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label}<span class="msr" aria-hidden="true">arrow_outward</span></a>`).join("")}</div>` : ""}
+      ${
+          p.links?.length
+              ? `<div class="pj-links" style="margin-top:2rem">${p.links
+                    .map(
+                        (l, k) =>
+                            `<a class="btn ${k ? "line" : "solid"}" href="${l.href}" target="_blank" rel="noopener noreferrer">${l.label}<span class="msr" aria-hidden="true">arrow_outward</span></a>`
+                    )
+                    .join("")}</div>`
+              : ""
+      }
     </header>
     <dl class="pj-meta">
       <div><dt>Role</dt><dd>${p.roleShort || "[Your role]"}</dd></div>
@@ -138,44 +196,62 @@ if (!p) {
       <a class="prev link" href="${projectUrl(prev)}">Previous: ${prev.title}</a>
     </nav>`;
 
-  document.title = `${p.title} | Eli Newsham`;
-  document.querySelector('meta[name="description"]').setAttribute("content", p.summary);
+                document.title = `${p.title} | Eli Newsham`;
+                document.querySelector('meta[name="description"]').setAttribute("content", p.summary);
 
-  /* ===== "On this page" highlights the section you're reading ===== */
-  const tocLinks = [...mount.querySelectorAll(".toc a")];
-  const spy = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (!e.isIntersecting) return;
-      tocLinks.forEach(a => a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + e.target.id)));
-    });
-  }, { rootMargin: "-35% 0px -60% 0px" });
-  mount.querySelectorAll(".pj-section").forEach(s => spy.observe(s));
+                /* "on this page" highlights */
+                const tocLinks = [...mount.querySelectorAll(".toc a")];
+                const spy = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((e) => {
+                            if (!e.isIntersecting) return;
+                            tocLinks.forEach((a) =>
+                                a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + e.target.id))
+                            );
+                        });
+                    },
+                    { rootMargin: "-35% 0px -60% 0px" }
+                );
+                mount.querySelectorAll(".pj-section").forEach((s) => spy.observe(s));
 
-  /* ===== Lightbox for process images ===== */
-  const lb = document.querySelector(".lightbox"), lbImg = lb.querySelector("img"), lbCap = lb.querySelector("p");
-  let set = [], at = 0;
-  const show = k => {
-    at = (k + set.length) % set.length;
-    lbImg.src = ROOT + set[at].src; lbImg.alt = set[at].caption || ""; lbImg.classList.toggle("pixel", !!set[at].pixel);
-    const count = set.length > 1 ? `${at + 1} of ${set.length}` : "";
-    lbCap.textContent = [set[at].caption, count && (set[at].caption ? `(${count})` : count)].filter(Boolean).join(" ");
-  };
-  mount.addEventListener("click", e => {
-    const b = e.target.closest("[data-shot]"); if (!b) return;
-    set = sets[b.dataset.set];
-    lb.querySelectorAll("[data-step]").forEach(s => s.hidden = set.length < 2);
-    show(+b.dataset.shot); lb.showModal();
-  });
-  lb.addEventListener("click", e => {
-    if (e.target === lb || e.target.closest("[data-close]")) lb.close();
-    const s = e.target.closest("[data-step]"); if (s) show(at + Number(s.dataset.step));
-  });
-  lb.addEventListener("keydown", e => { if (e.key === "ArrowRight") show(at + 1); if (e.key === "ArrowLeft") show(at - 1); });
-  lb.addEventListener("close", () => lbImg.removeAttribute("src"));
-  mount.querySelectorAll("[data-gallery]").forEach(initStrip);
-}
+                /* lightbox */
+                const lb = document.querySelector(".lightbox"),
+                    lbImg = lb.querySelector("img"),
+                    lbCap = lb.querySelector("p");
+                let set = [],
+                    at = 0;
+                const show = (k) => {
+                    at = (k + set.length) % set.length;
+                    lbImg.src = ROOT + set[at].src;
+                    lbImg.alt = set[at].caption || "";
+                    lbImg.classList.toggle("pixel", !!set[at].pixel);
+                    const count = set.length > 1 ? `${at + 1} of ${set.length}` : "";
+                    lbCap.textContent = [set[at].caption, count && (set[at].caption ? `(${count})` : count)]
+                        .filter(Boolean)
+                        .join(" ");
+                };
+                mount.addEventListener("click", (e) => {
+                    const b = e.target.closest("[data-shot]");
+                    if (!b) return;
+                    set = sets[b.dataset.set];
+                    lb.querySelectorAll("[data-step]").forEach((s) => (s.hidden = set.length < 2));
+                    show(+b.dataset.shot);
+                    lb.showModal();
+                });
+                lb.addEventListener("click", (e) => {
+                    if (e.target === lb || e.target.closest("[data-close]")) lb.close();
+                    const s = e.target.closest("[data-step]");
+                    if (s) show(at + Number(s.dataset.step));
+                });
+                lb.addEventListener("keydown", (e) => {
+                    if (e.key === "ArrowRight") show(at + 1);
+                    if (e.key === "ArrowLeft") show(at - 1);
+                });
+                lb.addEventListener("close", () => lbImg.removeAttribute("src"));
+                mount.querySelectorAll("[data-gallery]").forEach(initStrip);
+            }
 
-initChrome();
-</script>
-</body>
+            initChrome();
+        </script>
+    </body>
 </html>

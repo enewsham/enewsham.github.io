@@ -1,148 +1,273 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#141414">
-<style>html { background: #141414; color-scheme: dark; }</style>
-<title>Eli Newsham | Portfolio</title>
-<meta name="description" content="Eli Newsham: designer, developer, and artist working in games, VR, and interactive media.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300,0,0&display=block">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <a class="brand" href="#">Eli Newsham</a>
-    <nav aria-label="Primary"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-    <a class="btn solid small" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-  </div>
-</header>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="color-scheme" content="dark" />
+        <meta name="theme-color" content="#141414" />
+        <style>
+            html {
+                background: #141414;
+                color-scheme: dark;
+            }
+        </style>
+        <title>Eli Newsham | Portfolio</title>
+        <meta
+            name="description"
+            content="Eli Newsham | Portfolio"
+        />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..24,300,0,0&display=block"
+        />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
 
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-top">
-        <p class="hero-role">Designer, developer, artist</p>
-        <figure class="portrait">
-  <svg viewBox="0 0 100 100" role="img" aria-label="Portrait of Eli Newsham">
-    <defs><clipPath id="portrait-clip"><path id="portrait-shape"/></clipPath></defs>
-    <g clip-path="url(#portrait-clip)">
-      <rect class="face" x="0" y="0" width="100" height="100"/>
-      <image href="images/websitePic.png" x="0" y="0" width="100" height="100" preserveAspectRatio="xMidYMid slice"/>
-    </g>
-  </svg>
-</figure>
-      </div>
-      <h1 class="wordmark" aria-label="Eli Newsham"><span class="w" aria-hidden="true"><span>Eli</span></span> <span class="w" aria-hidden="true"><span>Newsham</span></span></h1>
-    </div>
-  </section>
+    <body>
+        <header class="top">
+            <div class="wrap">
+                <a class="brand" href="#">Eli Newsham</a>
+                <nav aria-label="Primary">
+                    <a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+                </nav>
+                <a class="btn solid small" href="resume/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            </div>
+        </header>
 
-  <section id="work">
-    <div class="wrap">
-      <div class="work-head">
-        <h2>Work</h2>
-        <div class="chips" role="group" aria-label="Filter projects"></div>
-      </div>
-      <div class="grid"></div>
-      <div class="empty" hidden><p>No projects in this category yet.</p><button class="btn line" type="button" data-clear>Show all work</button></div>
-    </div>
-  </section>
+        <main>
+            <!-- ==================== HERO ==================== -->
 
-  <section id="about" class="about">
-    <div class="wrap">
-      <h2>About</h2>
-      <div class="body">
-        <p class="lede">Passionate about designing interactive experiences, focusing on experimental and nontraditional ways to tell immersive stories.</p>
-        <p>I study Digital Narrative and Interactive Design at the University of Pittsburgh. Most of the game work I have done is within the Unity engine, experimenting with 2D, 3D, and VR. Outside of games, I have experience with video editing and animation.</p>
-        <p>For me, games are but one avenue to tell a story. Medium changes based on what will work best to tell a particular narrative, so I try to not limit myself to focusing in on games alone. Open to experimenting on various technical and creative interactive projects. </p>
-        <dl>
-          <div><dt>Education</dt><dd>University of Pittsburgh, Digital Narrative and Interactive Design, 2027</dd></div>
-          <div><dt>Awards</dt><dd>Best Narrative Design, Pitt Fall 2025 Game Jam (Paperworkx)<br>Best All Around Project, Pitt Spring 2026 Design Jam (Spruce)</dd></div>
-          <div><dt>Design</dt><dd>Narrative design, level design, inclusive user-centered design</dd></div>
-          <div><dt>Development</dt><dd>Unity, VR (Meta Quest 2), GitHub, Visual Studio Code, working knowledge of AI tools</dd></div>
-          <div><dt>Art</dt><dd>Concept art, level design, character design, storyboarding, traditional and digital</dd></div>
-        </dl>
-      </div>
-    </div>
-  </section>
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <div class="contact-band">
-        <h2>Get in touch</h2>
-        <a class="mail link" href="mailto:newshameli@gmail.com">newshameli@gmail.com</a>
-        <div class="actions">
-          <a class="btn line" href="https://github.com/enewsham" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="btn line" href="https://sonicdrives.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a><!-- add your itch.io profile link -->
-          <a class="btn line" href="https://www.linkedin.com/in/newshameli/" target="_blank" rel="noopener noreferrer">LinkedIn</a><!-- add your LinkedIn link -->
-          <a class="btn line" href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap"><span>Eli Newsham, 2026</span><span>Created with GitHub Pages</span></div></footer>
+            <section class="hero">
+                <div class="wrap">
+                    <div class="hero-top">
+                        <p class="hero-role">Designer, developer, artist</p>
+                        <figure class="portrait">
+                            <svg viewBox="0 0 100 100" role="img" aria-label="Portrait of Eli Newsham">
+                                <defs>
+                                    <clipPath id="portrait-clip"><path id="portrait-shape" /></clipPath>
+                                </defs>
+                                <g clip-path="url(#portrait-clip)">
+                                    <rect class="face" x="0" y="0" width="100" height="100" />
+                                    <image
+                                        href="icon/icon.png"
+                                        x="0"
+                                        y="0"
+                                        width="100"
+                                        height="100"
+                                        preserveAspectRatio="xMidYMid slice"
+                                    />
+                                </g>
+                            </svg>
+                        </figure>
+                    </div>
+                    <h1 class="wordmark" aria-label="Eli Newsham">
+                        <span class="w" aria-hidden="true"><span>Eli</span></span>
+                        <span class="w" aria-hidden="true"><span>Newsham</span></span>
+                    </h1>
+                </div>
+            </section>
 
-<script src="projects.js"></script>
-<script src="site.js"></script>
-<script>
-/* ===== Wordmark: scale the name to fill the page width ===== */
-const wordmark = document.querySelector(".wordmark");
-function fitWordmark() {
-  const box = wordmark.parentElement, pad = parseFloat(getComputedStyle(box).paddingLeft) * 2;
-  wordmark.style.fontSize = "100px";
-  wordmark.style.fontSize = Math.min(300, 100 * (box.clientWidth - pad) / wordmark.scrollWidth) + "px";
-}
-fitWordmark();
-document.fonts && document.fonts.ready.then(fitWordmark);
-addEventListener("resize", fitWordmark);
+            <!-- ==================== WORK ==================== -->
 
-/* ===== Portrait: one morph on load ===== */
-(function () {
-  const el = document.getElementById("portrait-shape");
-  const draw = k => el.setAttribute("d", shapePath(12, .055 * k, 46, k * .5));
-  if (reduced) return draw(1);
-  const s = performance.now(), ease = t => 1 - Math.pow(1 - t, 4);
-  (function f(now) { const t = Math.min(1, (now - s) / 1400); draw(ease(t)); if (t < 1) requestAnimationFrame(f); })(s);
-})();
+            <section id="work">
+                <div class="wrap">
+                    <div class="work-head">
+                        <h2>Work</h2>
+                        <div class="chips" role="group" aria-label="Filter projects"></div>
+                    </div>
+                    <div class="grid"></div>
+                    <div class="empty" hidden>
+                        <p>No projects in this category yet.</p>
+                        <button class="btn line" type="button" data-clear>Show all work</button>
+                    </div>
+                </div>
+            </section>
 
-/* ===== Project grid: each tile links to project.html?id=... ===== */
-const grid = document.querySelector(".grid");
-grid.innerHTML = PROJECTS.map(p => `
+            <!-- ==================== ABOUT ==================== -->
+
+            <section id="about" class="about">
+                <div class="wrap">
+                    <h2>About</h2>
+                    <div class="body">
+                        <p class="lede">
+                          Hello! I'm Eli. 
+                        </p>
+                        <p>
+                            I study Digital Narrative and Interactive Design at the University of Pittsburgh.
+                            Currently creating with a focus on serious games discussing real world issues.
+                            In the future, I aim to explore more hands-on work within the realm of XR technology.
+                            
+                        </p>
+                        <p>
+                            Most of the work I have done is within the Unity engine, spanning from 2D, 3D, and VR. Beyond Unity, I am
+                            currently learning to use the Unreal Engine and its Blueprints visual scripting system.
+                            Outside of game design and development, I have experience with writing, video editing, and 2D animation.
+                        </p>
+                        <p>
+                            For me, games are but one avenue to tell a story. Medium changes based on what will work
+                            best to tell a particular narrative, so I try to not limit myself to focusing in on games
+                            alone. More than open to experimenting on various technical and creative interactive projects.
+                        </p>
+                        <dl>
+                            <div>
+                                <dt>Education</dt>
+                                <dd>University of Pittsburgh, Digital Narrative and Interactive Design, 2027</dd>
+                            </div>
+                            <div>
+                                <dt>Awards</dt>
+                                <dd>
+                                    2025 Games for Social Impact: Best Narrative Design (Paperworkx)
+                                    <br/>
+                                    2026 Pitt Design Jam: Best All Around Project (Spruce)
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Design</dt>
+                                <dd>
+                                    Narrative design, level design, inclusive user-centered design
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Development</dt>
+                                <dd>
+                                    Unity, VR (Meta Quest 2), GitHub, Visual Studio Code, working knowledge of AI tools
+
+                                </dd>
+                            </div>
+                            <div>
+                                <dt>Art</dt>
+                                <dd>
+                                    Concept art, level design, character design, storyboarding, traditional and digital
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================== CONTACT ==================== -->
+
+            <section id="contact" class="contact">
+                <div class="wrap">
+                    <div class="contact-band">
+                        <h2>Get in touch</h2>
+                        <a class="mail link" href="mailto:newshameli@gmail.com">newshameli@gmail.com</a>
+                        <div class="actions">
+                                <!-- GITHUB -->
+                            <a
+                                class="btn line"
+                                href="https://github.com/enewsham"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >GitHub</a
+                            >
+                                <!-- ITCH.IO -->
+                            <a
+                                
+                                class="btn line"
+                                href="https://sonicdrives.itch.io/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >itch.io</a>
+                                <!-- LINKEDIN -->
+                            <a
+                                class="btn line"
+                                href="https://www.linkedin.com/in/newshameli/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >LinkedIn</a>
+
+                                <!-- RESUME -->
+                            <a class="btn line" href="resume/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap"><span>Eli Newsham, 2026</span><span>Created with GitHub Pages</span></div>
+        </footer>
+
+        <script src="projects.js"></script>
+        <script src="site.js"></script>
+        <script>
+
+            const wordmark = document.querySelector(".wordmark");
+            function fitWordmark() {
+                const box = wordmark.parentElement,
+                    pad = parseFloat(getComputedStyle(box).paddingLeft) * 2;
+                wordmark.style.fontSize = "100px";
+                wordmark.style.fontSize = Math.min(300, (100 * (box.clientWidth - pad)) / wordmark.scrollWidth) + "px";
+            }
+            fitWordmark();
+            document.fonts && document.fonts.ready.then(fitWordmark);
+            addEventListener("resize", fitWordmark);
+
+            (function () {
+                const el = document.getElementById("portrait-shape");
+                const draw = (k) => el.setAttribute("d", shapePath(12, 0.055 * k, 46, k * 0.5));
+                if (reduced) return draw(1);
+                const s = performance.now(),
+                    ease = (t) => 1 - Math.pow(1 - t, 4);
+                (function f(now) {
+                    const t = Math.min(1, (now - s) / 1400);
+                    draw(ease(t));
+                    if (t < 1) requestAnimationFrame(f);
+                })(s);
+            })();
+
+            /* project grid */
+            const grid = document.querySelector(".grid");
+            grid.innerHTML = PROJECTS.map(
+                (p) => `
   <a class="proj tile" href="${projectUrl(p)}" data-id="${p.id}" style="view-transition-name: tile-${p.id}">
     <div class="tile-media">${cover(p)}<span class="open" aria-hidden="true"><span class="msr">arrow_outward</span></span></div>
     <div class="tile-row"><h3>${p.title}</h3><span class="year">${p.year}</span></div>
     <p>${p.summary}</p>
     <ul class="tags">${li(p.tags)}</ul>
-  </a>`).join("");
-document.querySelector(".total")?.replaceChildren(PROJECTS.length);   // optional project count next to the heading
+  </a>`
+            ).join("");
+            document.querySelector(".total")?.replaceChildren(PROJECTS.length); // optional project count next to the heading
 
-/* ===== Tag filter ===== */
-let active = "All";
-const chips = document.querySelector(".chips");
-chips.innerHTML = FILTERS.map(f => {
-  const n = f === "All" ? PROJECTS.length : PROJECTS.filter(p => p.cats.includes(f)).length;
-  return `<button class="chip" type="button" data-f="${f}" aria-pressed="${f === "All"}">${f}<span class="n">${n}</span></button>`;
-}).join("");
-function applyFilter() {
-  vt(() => {
-    chips.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.f === active)));
-    let shown = 0;
-    grid.querySelectorAll(".proj").forEach(el => {
-      const on = active === "All" || byId(el.dataset.id).cats.includes(active);
-      el.hidden = !on; shown += on;
-    });
-    document.querySelector(".empty").hidden = shown > 0;
-  });
-}
-chips.addEventListener("click", e => { const b = e.target.closest(".chip"); if (b) { active = b.dataset.f; applyFilter(); } });
-document.querySelector("[data-clear]").addEventListener("click", () => { active = "All"; applyFilter(); });
+            /* tagging filter */
+            let active = "All";
+            const chips = document.querySelector(".chips");
+            chips.innerHTML = FILTERS.map((f) => {
+                const n = f === "All" ? PROJECTS.length : PROJECTS.filter((p) => p.cats.includes(f)).length;
+                return `<button class="chip" type="button" data-f="${f}" aria-pressed="${f === "All"}">${f}<span class="n">${n}</span></button>`;
+            }).join("");
+            function applyFilter() {
+                vt(() => {
+                    chips
+                        .querySelectorAll(".chip")
+                        .forEach((c) => c.setAttribute("aria-pressed", String(c.dataset.f === active)));
+                    let shown = 0;
+                    grid.querySelectorAll(".proj").forEach((el) => {
+                        const on = active === "All" || byId(el.dataset.id).cats.includes(active);
+                        el.hidden = !on;
+                        shown += on;
+                    });
+                    document.querySelector(".empty").hidden = shown > 0;
+                });
+            }
+            chips.addEventListener("click", (e) => {
+                const b = e.target.closest(".chip");
+                if (b) {
+                    active = b.dataset.f;
+                    applyFilter();
+                }
+            });
+            document.querySelector("[data-clear]").addEventListener("click", () => {
+                active = "All";
+                applyFilter();
+            });
 
-initChrome();
-</script>
-</body>
+            initChrome();
+        </script>
+
+    </body>
 </html>
