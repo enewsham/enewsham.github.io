@@ -422,9 +422,12 @@ const PROJECTS = [
                 caption: "Pixel-art language-services poster",
                 pixel: true,
             },
+            { src: "project_pg/paperworkx/img/posters/Gwze8t.png", caption: "Poster when interacted with in game", pixel: true },
             
             { src: "project_pg/paperworkx/img/sprites/printer_empty.png", caption: "Printer sprite, no paper", pixel: true },
             { src: "project_pg/paperworkx/img/sprites/printer_paper.png", caption: "Printer sprite, includes paper", pixel: true },
+            
+            
             { src: "project_pg/paperworkx/img/sprites/cursor.png", caption: "Unity game cursor", pixel: true },
             { src: "project_pg/paperworkx/img/sprites/interactable.png", caption: "Sprite indicates when item is interactable", pixel: true },
             { src: "project_pg/paperworkx/img/sprites/shadow.png", caption: "Game item shadow", pixel: true },
@@ -437,6 +440,8 @@ const PROJECTS = [
                 src: "project_pg/paperworkx/cover/paperworkx_cover.png",
                 caption: "The immigration office, where the player's robot heads to a terminal",
             },
+            { src: "project_pg/paperworkx/img/TcV2zn.png", caption: "Part of the introduction cutscene to Paperworkx" },
+            { src: "project_pg/paperworkx/img/__zfma.png", caption: "Example of one of the quiz-style questions asked in game" },
             
             { src: "project_pg/paperworkx/img/terminal.png", caption: "Terminal sprite", pixel: true },
             
