@@ -392,6 +392,7 @@ const PROJECTS = [
             "Drew the title art, including the pixel-art rocket",
             "Did pixel art for various other sprites, such as the printer and terminal computer",
         ],
+        
         process: [
             "We began by brainstorming ideas for the theme of ‘migration’. Once we solidified our project idea, we first spoke with an immigration expert who had volunteered to help teams at the game jam. She led us in a good direction, giving us tips on how to most appropriately address this issue while doing so through a satirical lens. One of my team’s main concerns was the balance between the humor of satire and the seriousness such an issue requires. She also provided insight into the immigration process in regards to paperwork, and some of the ridiculous questions presented.",
             "This led us with solid insight to developing the quiz questions, which took a significant amount of time. We wrote around 60 questions at first, placing them into a script that randomized the order they were presented in within the game. We then adjusted based on scope, as well as on feedback from peers who play tested our game during the development process.",
